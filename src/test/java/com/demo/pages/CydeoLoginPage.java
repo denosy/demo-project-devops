@@ -11,13 +11,13 @@ public class CydeoLoginPage {
         PageFactory.initElements(Driver.getDriver(),this);
     }
 
-    @FindBy(id = "username")
+    @FindBy(xpath = "//input[@data-qa='login-email']")
     public WebElement username;
 
-    @FindBy(id="password")
+    @FindBy(xpath="//input[@data-qa='login-password']")
     public WebElement password;
 
-    @FindBy(css = "button[type='submit']")
+    @FindBy(xpath = "//input[@data-qa='login-password']")
     public WebElement continueButton;
 
 

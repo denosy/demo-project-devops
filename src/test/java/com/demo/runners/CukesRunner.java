@@ -16,7 +16,7 @@ import org.junit.runner.RunWith;
         features = "src/test/resources/features",
         glue = "com/demo/step_definitions",
         dryRun = false,
-        tags = "@cydeo",
+        tags = "@validLogin",
         publish = true //generating a report with public link
 )
 public class CukesRunner {}

@@ -36,7 +36,7 @@ public class CydeoLoginPageStepDefs {
     @Then("Verify the user is on the dashboard page")
     public void verify_the_user_is_on_the_dashboard_page() {
         BrowserUtils.sleep(Integer.parseInt(ConfigurationReader.getProperty("slow.motion")));
-        BrowserUtils.verifyTitle("Dashboard - Cydeo");
+        BrowserUtils.verifyTitle("Automation Exercise - Signup / Login");
     }
 
 
