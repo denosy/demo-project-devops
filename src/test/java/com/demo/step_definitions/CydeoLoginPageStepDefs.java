@@ -18,13 +18,13 @@ public class CydeoLoginPageStepDefs {
     @When("User enters the valid username")
     public void user_enters_the_valid_username() {
         BrowserUtils.sleep(Integer.parseInt(ConfigurationReader.getProperty("slow.motion")));
-        cydeoLoginPage.username.sendKeys(System.getenv("cydeo.username"));
+        cydeoLoginPage.username.sendKeys("cbble02@gmail.com");
     }
 
     @When("User enters the valid password")
     public void user_enters_the_valid_password() {
         BrowserUtils.sleep(Integer.parseInt(ConfigurationReader.getProperty("slow.motion")));
-        cydeoLoginPage.password.sendKeys(System.getenv("cydeo.password"));
+        cydeoLoginPage.password.sendKeys("545823");
     }
 
     @When("User clicks the Continue button")
