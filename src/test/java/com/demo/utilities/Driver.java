@@ -52,7 +52,8 @@ public class Driver {
                     options.addArguments("--headless");
                     driverPool.set(new FirefoxDriver(options));
                 }
-                case "grid-chrome-local"->{
+             //   case "grid-chrome-local"->{
+                    case "remote-chrome"->{
                     ChromeOptions remoteOptions = new ChromeOptions();
                     remoteOptions.addArguments("--headless=new");
                     try {
@@ -80,8 +81,8 @@ public class Driver {
 
                 case "remote-chrome-aws"->{
                     ChromeOptions remoteOptions = new ChromeOptions();
-                   // remoteOptions.addArguments("--start-maximized");
-                    remoteOptions.addArguments("--headless", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu");
+                    remoteOptions.addArguments("--start-maximized");
+                   /// remoteOptions.addArguments("--headless", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu");
                     try {
                         driverPool.set(new RemoteWebDriver(new URL(gridUrl), remoteOptions));
                     } catch (MalformedURLException e) {
